@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Bartuś LiquiClean</title>
+
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="plyn.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div id="navbar"></div>
+
+
+
+<section class="clean-hero">
+
+<div class="clean-left">
+
+<h1 id="clean-title">Grease Killer</h1>
+
+<p id="clean-desc" class="clean-desc">
+Zaawansowany środek do usuwania tłuszczu kuchennego. 
+Aktywna formuła rozpuszcza nawet przypalone zabrudzenia 
+z kuchenek, okapów i blatów kuchennych.
+</p>
+
+<div class="clean-specs">
+750 ml • aktywna formuła • szybkie działanie
+</div>
+
+<div class="clean-price">
+12,99 zł
+</div>
+
+<div class="clean-switch">
+
+<button class="clean-btn active" data-clean="grease">
+Grease Killer
+</button>
+
+<button class="clean-btn" data-clean="stone">
+Stone Breaker
+</button>
+
+<button class="clean-btn" data-clean="mold">
+Mold Destroyer
+</button>
+
+</div>
+
+</div>
+
+
+<div class="clean-right">
+
+<div class="clean-glow" id="cleanGlow"></div>
+
+<img src="grease.png"
+id="cleanImage"
+class="clean-image">
+
+</div>
+
+</section>
+
+
+
+<section class="clean-info">
+
+<div class="clean-grid">
+
+<div>
+
+<h2>Skład</h2>
+
+<div class="ingredients-box">
+
+<p id="clean-ingredients">
+woda, środki biobójcze, surfaktanty, stabilizatory,
+substancje zapachowe
+</p>
+
+</div>
+
+</div>
+
+
+</div>
+
+</section>
+
+
+
+<section class="clean-section">
+
+<h2>Moc czystości w Bartusiowym stylu</h2>
+
+<p class="clean-desc2">
+Bartuś LiquiClean to linia nowoczesnych środków czystości 
+stworzonych do konkretnych zadań. Każdy wariant posiada 
+wyspecjalizowaną formułę pozwalającą szybko usunąć 
+najtrudniejsze zabrudzenia w domu.
+</p>
+
+<div class="clean-grid2">
+
+<div class="clean-box">
+<div class="clean-icon">⚡</div>
+<h3>Szybkie działanie</h3>
+<p>Aktywna formuła zaczyna działać natychmiast po aplikacji.</p>
+</div>
+
+<div class="clean-box">
+<div class="clean-icon">🧪</div>
+<h3>Skoncentrowana formuła</h3>
+<p>Specjalistyczne składniki rozpuszczają nawet uporczywe zabrudzenia.</p>
+</div>
+
+<div class="clean-box">
+<div class="clean-icon">✨</div>
+<h3>Profesjonalny efekt</h3>
+<p>Czyste powierzchnie bez smug i osadów.</p>
+</div>
+
+</div>
+
+
+
+
+</section>
+
+
+<script src="plyn.js" defer></script>
+<script>
+fetch("/navbar.html")
+.then(res => res.text())
+.then(data => {
+document.getElementById("navbar").innerHTML = data;
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Bartuś Meals</title>
+
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="meals.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+
+<div id="navbar"></div>
+
+
+
+
+<section class="meals-hero">
+
+<div class="meals-left">
+
+<h1 id="meal-title">Spaghetti Power</h1>
+
+<p id="meal-desc" class="meal-desc">
+Klasyczne spaghetti w sosie pomidorowym z aromatycznymi ziołami.
+Prosty skład, wysoka sytość i pełny smak prawdziwego dania.
+</p>
+
+<div class="meal-specs">
+420 kcal • 25 g białka • 400 g
+</div>
+
+<div class="meal-price">
+12,99 zł
+</div>
+
+<div class="meal-switch">
+
+<button class="meal-btn active" data-meal="spaghetti">
+Spaghetti Power
+</button>
+
+<button class="meal-btn" data-meal="penne">
+Green Pasta Boost
+</button>
+
+<button class="meal-btn" data-meal="rice">
+Rice Chicken Fuel
+</button>
+
+</div>
+
+</div>
+
+<div class="meals-right">
+
+<div class="meal-glow" id="mealGlow"></div>
+
+<img src="meal-spaghetti.png"
+id="mealImage"
+class="meal-image">
+
+</div>
+
+</section>
+
+
+<section class="meal-info">
+
+<div class="meal-grid">
+
+<div>
+<h2>Skład</h2>
+<p id="ingredients-text">
+Makaron pszenny, pomidory, koncentrat pomidorowy,
+oliwa z oliwek, czosnek, bazylia, oregano, sól morska.
+</p>
+</div>
+
+<div>
+<h2>Wartości odżywcze (na 100 g)</h2>
+
+<table class="nutrition-table">
+
+<tr><td>Energia</td><td>95 kcal</td></tr>
+<tr><td>Tłuszcz</td><td>2 g</td></tr>
+<tr><td>Węglowodany</td><td>15 g</td></tr>
+<tr><td>Białko</td><td>6 g</td></tr>
+<tr><td>Sól</td><td>0,4 g</td></tr>
+
+</table>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="build-meal">
+
+<h2>Siła Składników</h2>
+<p class="build-desc">
+Sprawdź z czego powstają dania Bartuś Meals.
+Kliknij składnik aby zobaczyć jego rolę w posiłku.
+</p>
+
+<div class="ingredient-grid">
+
+<div class="ingredient" data-ing="pasta">🍝</div>
+<div class="ingredient" data-ing="chicken">🐔</div>
+<div class="ingredient" data-ing="sauce">🍅</div>
+<div class="ingredient" data-ing="herbs">🌿</div>
+
+</div>
+
+<div class="ingredient-info">
+
+<div class="ingredient-big" id="ingredient-big">
+🍝
+</div>
+
+<h3 id="ingredient-title">Kliknij składnik</h3>
+
+<p id="ingredient-desc">
+Wybierz element aby zobaczyć jego rolę w daniu.
+</p>
+
+</div>
+
+</section>
+
+<section class="protein-section">
+
+<h2>Białkowa siła prosto od Bartusia!</h2>
+
+<p class="protein-desc">
+Bartuś Meals powstały z myślą o osobach aktywnych.
+Każde danie zawiera porcję kurczaka jako źródło białka
+oraz makaron lub ryż zapewniający energię potrzebną
+do treningu i regeneracji.
+</p>
+
+<div class="protein-grid">
+
+<div class="protein-box">
+<div class="protein-icon">🐔</div>
+<h3>Źródło białka</h3>
+<p>Każde danie zawiera kurczaka jako pełnowartościowe źródło białka.</p>
+</div>
+
+<div class="protein-box">
+<div class="protein-icon">⚡</div>
+<h3>Energia do działania</h3>
+<p>Makaron lub ryż dostarczają energii potrzebnej przed lub po treningu.</p>
+</div>
+
+<div class="protein-box">
+<div class="protein-icon">⏱</div>
+<h3>Gotowe w 3 minuty</h3>
+<p>Podgrzewasz i jesz. Idealne gdy nie masz czasu gotować.</p>
+</div>
+
+</div>
+
+
+<div class="protein-dessert">
+
+<div class="dessert-box">
+
+<img src="../batony.png" class="dessert-image">
+
+<div class="dessert-text">
+
+<h3>A na deser?</h3>
+
+<p>
+Po solidnym posiłku sprawdź również nasze
+<strong>Bartuś Protein+</strong> – wysokobiałkowe batony
+dla osób aktywnych.
+</p>
+
+<a href="../batony/batony.html" class="protein-btn">
+Sprawdź batony proteinowe
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<script src="meals.js"></script>
+<script>
+fetch("/navbar.html")
+.then(res => res.text())
+.then(data => {
+document.getElementById("navbar").innerHTML = data;
+});
+</script>
+</body>
+</html>

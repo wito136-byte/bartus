@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>UltraSafe Calculator</title>
+
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="kalkulator.css">
+
+</head>
+
+<body>
+
+<div id="navbar"></div>
+
+<section class="calc-hero">
+
+<h1 class="calc-title">
+ULTRASAFE<br>FINANCIAL CALCULATOR
+</h1>
+
+<p class="calc-sub">
+Jedna decyzja. <b>380 000 zł różnicy.</b>
+</p>
+
+<img src="../kondomy.png" class="product-img" id="productImg">
+
+</section>
+
+
+
+<section class="calc-controls">
+
+<h2>Ile razy w miesiącu używasz Bartusia?</h2>
+
+<div class="use-buttons">
+
+<button data-use="2">2</button>
+<button data-use="4" class="active">4</button>
+<button data-use="8">8</button>
+<button data-use="12">12</button>
+
+</div>
+
+
+<div class="income-box">
+
+<label>Twoja miesięczna wypłata</label>
+
+<div class="income-value">
+<span id="incomeValue">4500</span> zł
+</div>
+
+<input type="range" min="2000" max="10000" step="100" value="4500" id="incomeSlider">
+
+</div>
+
+</section>
+
+
+
+<section class="calc-result">
+
+<h2>BARTUŚ URATOWAŁ CI</h2>
+
+<div class="money" id="money">
+0 zł
+</div>
+
+<div id="confetti"></div>
+
+<div class="bartus">
+
+<img src="glowa.png">
+
+<div class="speech" id="speech">
+Bartuś mówi: dobra decyzja.
+</div>
+
+</div>
+
+</section>
+
+
+
+<section class="things">
+
+<h2>Za tę kwotę możesz mieć</h2>
+
+<div class="things-grid" id="thingsGrid"></div>
+
+</section>
+
+
+
+<section class="calc-cta">
+
+<a href="kondomy.html" class="cta-button">
+WYBIERZ ULTRASAFE
+</a>
+
+</section>
+
+
+<script src="kalkulator.js"></script>
+
+<script>
+fetch("/navbar.html")
+.then(res => res.text())
+.then(data => {
+document.getElementById("navbar").innerHTML = data;
+});
+</script>
+
+</body>
+</html>

@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Bartuś Protein Fuel</title>
+
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="shake.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div id="navbar"></div>
+
+<section class="shake-hero">
+
+<div class="shake-left">
+
+<h1 id="shake-title">Chocolate Core</h1>
+
+<p id="shake-desc" class="shake-desc">
+Czekoladowy shake proteinowy o intensywnym smaku kakao.
+Zawiera aż 50 g białka i nie zawiera dodatku cukru.
+Gotowy napój dla osób aktywnych fizycznie.
+</p>
+
+<div class="shake-specs">
+300 ml • 50 g białka • zero added sugar
+</div>
+
+<div class="shake-price">
+9,99 zł
+</div>
+
+<div class="shake-switch">
+
+<button class="shake-btn active" data-shake="chocolate">
+Chocolate Core
+</button>
+
+<button class="shake-btn" data-shake="vanilla">
+Vanilla Charge
+</button>
+
+<button class="shake-btn" data-shake="strawberry">
+Strawberry Boost
+</button>
+
+</div>
+
+</div>
+
+<div class="shake-right">
+
+<div class="shake-glow" id="shakeGlow"></div>
+
+<img src="chocolate.png"
+id="shakeImage"
+class="shake-image">
+
+</div>
+
+</section>
+
+<section class="shake-info">
+
+<div class="shake-grid">
+
+<div>
+
+<h2>Skład</h2>
+
+<p id="shake-ingredients">
+Mleko, koncentrat białek mleka, kakao o obniżonej zawartości tłuszczu,
+stabilizator: karagen, emulgator: mono i diglicerydy kwasów tłuszczowych,
+aromaty, substancja słodząca: sukraloza, witaminy: D, B6, B12.
+</p>
+
+</div>
+
+<div>
+
+<h2>Wartości odżywcze (na 100 ml)</h2>
+
+<table class="nutrition-table">
+
+<tr><td>Energia</td><td>62 kcal</td></tr>
+<tr><td>Tłuszcz</td><td>1,2 g</td></tr>
+<tr><td>Węglowodany</td><td>3 g</td></tr>
+<tr><td>Białko</td><td>16 g</td></tr>
+<tr><td>Sól</td><td>0,15 g</td></tr>
+
+</table>
+
+</div>
+
+</div>
+
+</section>
+
+
+<section class="protein-section">
+
+<h2>Dlaczego Bartuś Protein Fuel?</h2>
+
+<p class="protein-desc">
+Protein Fuel to wygodny sposób na dostarczenie dużej ilości białka
+bez przygotowywania shake'ów i mieszania odżywek. Otwierasz butelkę
+i masz gotowy napój wspierający regenerację mięśni.
+</p>
+
+<div class="protein-grid">
+
+<div class="protein-box">
+<div class="protein-icon">💪</div>
+<h3>50 g białka</h3>
+<p>Wysoka dawka białka wspiera regenerację mięśni i utrzymanie masy mięśniowej.</p>
+</div>
+
+<div class="protein-box">
+<div class="protein-icon">⚡</div>
+<h3>Natychmiastowa energia</h3>
+<p>Gotowy napój proteinowy idealny po treningu lub w ciągu dnia.</p>
+</div>
+
+<div class="protein-box">
+<div class="protein-icon">🥤</div>
+<h3>Ready to drink</h3>
+<p>Bez shakerów i bez przygotowania. Otwierasz i pijesz.</p>
+</div>
+
+</div>
+
+
+<div class="protein-dessert">
+
+<div class="dessert-box">
+
+<img src="../meals.png" class="dessert-image">
+
+<div class="dessert-text">
+
+<h3>Potrzebujesz pełnego posiłku?</h3>
+
+<p>
+Sprawdź również <strong>Bartuś Meals</strong> — gotowe dania
+wysokobiałkowe stworzone dla osób aktywnych fizycznie.
+Pełny posiłek w kilka minut.
+</p>
+
+<a href="../meals/meals.html" class="protein-btn">
+Zobacz Bartuś Meals
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<script src="shake.js"></script>
+<script>
+fetch("/navbar.html")
+.then(res => res.text())
+.then(data => {
+document.getElementById("navbar").innerHTML = data;
+});
+</script>
+
+
+</body>
+</html>

@@ -1,0 +1,828 @@
+.shake-hero{
+
+display:flex;
+justify-content:space-between;
+align-items:center;
+
+padding:80px 10%;
+gap:80px;
+
+min-height:85vh;
+background:white;
+
+}
+
+.shake-left{
+max-width:600px;
+}
+
+.shake-left h1{
+
+font-size:72px;
+font-weight:800;
+margin-bottom:25px;
+
+}
+
+.shake-desc{
+
+font-size:18px;
+line-height:1.7;
+margin-bottom:30px;
+color:#444;
+
+}
+
+.shake-specs{
+
+font-weight:600;
+color:#666;
+margin-bottom:20px;
+
+}
+
+.shake-price{
+
+font-size:26px;
+font-weight:700;
+margin-bottom:30px;
+
+}
+
+.shake-right{
+
+position:relative;
+flex:1;
+
+display:flex;
+justify-content:center;
+align-items:center;
+
+}
+
+.shake-image{
+
+height:70vh;
+max-height:800px;
+
+animation:float 6s ease-in-out infinite;
+transition:.4s ease;
+
+position:relative;
+z-index:2;
+
+}
+
+.shake-glow{
+
+position:absolute;
+
+width:900px;
+height:900px;
+
+border-radius:50%;
+
+filter:blur(150px);
+opacity:0.8;
+
+z-index:1;
+
+background:radial-gradient(circle,#7a2f14 0%,#4a1d0c 50%,transparent 70%);
+
+}
+
+.shake-switch{
+
+display:flex;
+gap:16px;
+flex-wrap:wrap;
+
+}
+
+.shake-btn{
+
+padding:12px 20px;
+
+border-radius:40px;
+border:1px solid #ddd;
+
+background:white;
+
+cursor:pointer;
+
+font-weight:600;
+
+transition:.25s ease;
+
+}
+
+.shake-btn:hover{
+
+transform:translateY(-4px);
+box-shadow:0 10px 25px rgba(0,0,0,0.08);
+
+}
+
+.shake-btn.active{
+
+border:2px solid #111;
+
+}
+
+.shake-info{
+
+padding:120px 10%;
+background:#f5f5f7;
+
+}
+
+.shake-grid{
+
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:80px;
+
+}
+
+.shake-grid h2{
+
+font-size:32px;
+margin-bottom:20px;
+
+}
+
+.shake-list{
+
+line-height:2;
+
+}
+
+.switching{
+
+opacity:0;
+transform:scale(.96) translateY(10px);
+
+transition:.35s ease;
+
+}
+.protein-section{
+
+padding:120px 10%;
+background:white;
+text-align:center;
+
+}
+
+.protein-section h2{
+
+font-size:42px;
+margin-bottom:20px;
+
+}
+
+.protein-desc{
+
+max-width:700px;
+margin:auto;
+font-size:18px;
+color:#555;
+line-height:1.7;
+margin-bottom:60px;
+
+}
+
+.protein-grid{
+
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:40px;
+
+}
+
+.protein-box{
+
+padding:40px;
+border-radius:20px;
+background:#f5f5f7;
+
+transition:.25s;
+
+}
+
+
+.protein-box:hover{
+
+transform:translateY(-6px);
+
+}
+
+.protein-icon{
+
+font-size:60px;
+margin-bottom:15px;
+
+}
+
+.protein-dessert{
+
+margin-top:90px;
+
+}
+
+.dessert-box{
+
+display:flex;
+align-items:center;
+justify-content:center;
+gap:60px;
+
+background:linear-gradient(180deg,#f8f8f8,#f2f2f2);
+
+padding:60px;
+border-radius:28px;
+
+max-width:900px;
+margin:auto;
+
+}
+
+.dessert-image{
+
+height:220px;
+transform:rotate(-8deg);
+filter:drop-shadow(0 40px 60px rgba(0,0,0,0.25));
+transition:0.35s ease;
+
+}
+
+.dessert-box:hover .dessert-image{
+
+transform:rotate(-3deg) scale(1.08);
+filter:drop-shadow(0 60px 90px rgba(0,0,0,0.35));
+
+}
+
+.protein-btn{
+
+display:inline-block;
+margin-top:15px;
+padding:14px 28px;
+
+border-radius:40px;
+background:#111;
+color:white;
+
+text-decoration:none;
+font-weight:600;
+
+}
+.dessert-image{
+height:180px;
+transform:rotate(-8deg) scale(1.1);
+}
+.protein-engine{
+
+padding:140px 10%;
+text-align:center;
+background:#f5f5f7;
+
+}
+
+.engine-desc{
+
+max-width:650px;
+margin:20px auto 50px auto;
+color:#555;
+line-height:1.7;
+
+}
+
+.engine-btn{
+
+padding:18px 36px;
+border-radius:50px;
+
+border:none;
+background:#111;
+color:white;
+
+font-weight:600;
+font-size:16px;
+
+cursor:pointer;
+transition:.25s;
+
+}
+
+.engine-btn:hover{
+
+transform:translateY(-4px);
+box-shadow:0 20px 40px rgba(0,0,0,0.2);
+
+}
+
+.engine-loader{
+
+margin-top:40px;
+font-size:20px;
+opacity:0;
+transition:.4s;
+
+}
+
+.engine-result{
+
+margin-top:80px;
+opacity:0;
+transform:translateY(30px);
+transition:.6s;
+
+}
+
+.engine-products{
+
+display:flex;
+justify-content:center;
+gap:80px;
+margin-bottom:60px;
+
+}
+
+.engine-item{
+
+text-align:center;
+transform:scale(.9);
+opacity:0;
+
+}
+
+.engine-item img{
+
+height:180px;
+filter:drop-shadow(0 40px 60px rgba(0,0,0,0.25));
+animation:float 6s ease-in-out infinite;
+
+}
+
+.engine-total{
+
+font-size:24px;
+font-weight:600;
+
+}
+
+#proteinCounter{
+
+font-size:60px;
+font-weight:800;
+margin-top:10px;
+
+}
+.engine-inputs{
+
+display:flex;
+justify-content:center;
+gap:20px;
+margin-bottom:60px;
+flex-wrap:wrap;
+
+}
+
+.engine-inputs input,
+.engine-inputs select{
+
+padding:16px 22px;
+border-radius:40px;
+border:1px solid #ddd;
+
+font-size:16px;
+min-width:200px;
+
+background:white;
+
+}
+
+.engine-inputs input:focus,
+.engine-inputs select:focus{
+
+outline:none;
+border:1px solid #111;
+
+}
+.protein-engine{
+
+padding:140px 10%;
+background:#f5f5f7;
+text-align:center;
+
+}
+
+.engine-desc{
+
+max-width:650px;
+margin:20px auto 60px auto;
+line-height:1.7;
+color:#555;
+
+}
+
+.engine-ui{
+
+max-width:700px;
+margin:auto;
+
+}
+
+.weight-value{
+
+font-size:72px;
+font-weight:800;
+margin-bottom:20px;
+
+}
+
+.weight-slider{
+
+width:400px;
+height:6px;
+appearance:none;
+background:#ddd;
+border-radius:10px;
+
+}
+
+.weight-slider::-webkit-slider-thumb{
+
+appearance:none;
+width:26px;
+height:26px;
+border-radius:50%;
+background:#111;
+cursor:pointer;
+
+}
+
+.training-buttons{
+
+display:flex;
+justify-content:center;
+gap:20px;
+margin:30px 0;
+
+}
+
+.training-btn{
+
+padding:16px 26px;
+border-radius:40px;
+border:1px solid #ddd;
+cursor:pointer;
+font-weight:600;
+transition:.25s;
+
+}
+
+.training-btn:hover{
+
+transform:translateY(-3px);
+
+}
+
+.training-btn.active{
+
+background:#111;
+color:white;
+border:1px solid #111;
+
+}
+
+.training-desc{
+
+font-size:14px;
+color:#666;
+margin-bottom:40px;
+
+}
+
+.engine-btn{
+
+padding:18px 36px;
+border-radius:40px;
+border:none;
+background:#111;
+color:white;
+font-weight:600;
+cursor:pointer;
+transition:.25s;
+
+}
+
+.engine-btn:hover{
+
+transform:translateY(-4px);
+box-shadow:0 20px 40px rgba(0,0,0,0.2);
+
+}
+
+.engine-loader{
+
+margin-top:40px;
+font-size:20px;
+opacity:0;
+transition:.4s;
+
+}
+
+.engine-result{
+
+margin-top:80px;
+opacity:0;
+transform:translateY(30px);
+transition:.6s;
+
+}
+
+.engine-products{
+
+display:flex;
+justify-content:center;
+gap:80px;
+margin-bottom:60px;
+
+}
+
+.engine-item{
+
+text-align:center;
+opacity:0;
+transform:scale(.8);
+
+}
+
+.engine-item img{
+
+height:180px;
+filter:drop-shadow(0 40px 60px rgba(0,0,0,0.25));
+animation:float 6s ease-in-out infinite;
+
+}
+
+.engine-item span{
+
+display:block;
+margin-top:8px;
+font-weight:600;
+color:#555;
+
+}
+
+.engine-summary{
+
+display:flex;
+justify-content:center;
+gap:120px;
+
+}
+
+.engine-summary div{
+
+font-size:18px;
+
+}
+
+.engine-summary div div{
+
+font-size:60px;
+font-weight:800;
+margin-top:10px;
+
+}
+
+/* CHOOSE YOUR FUEL */
+
+.fuel-chooser{
+
+padding:140px 10%;
+text-align:center;
+background:#f5f5f7;
+
+}
+
+.fuel-chooser h2{
+
+font-size:48px;
+margin-bottom:15px;
+
+}
+
+.fuel-desc{
+
+max-width:600px;
+margin:auto;
+margin-bottom:80px;
+color:#555;
+font-size:18px;
+line-height:1.7;
+
+}
+
+/* GRID */
+
+.fuel-grid{
+
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:40px;
+
+max-width:1100px;
+margin:auto;
+
+}
+
+/* KARTY */
+
+.fuel-option{
+
+background:white;
+padding:50px 30px;
+
+border-radius:26px;
+
+cursor:pointer;
+
+transition:0.35s cubic-bezier(.2,.8,.2,1);
+
+box-shadow:
+0 10px 30px rgba(0,0,0,0.08),
+inset 0 1px 0 rgba(255,255,255,.6);
+
+display:flex;
+flex-direction:column;
+align-items:center;
+justify-content:center;
+
+}
+
+/* EMOJI */
+
+.fuel-option{
+
+font-size:70px;
+
+}
+
+/* TEKST */
+
+.fuel-option p{
+
+font-size:18px;
+font-weight:600;
+margin-top:20px;
+color:#111;
+
+}
+
+/* HOVER */
+
+.fuel-option:hover{
+
+transform:translateY(-10px) scale(1.04);
+
+box-shadow:
+0 25px 60px rgba(0,0,0,0.18);
+
+}
+
+/* ANIMACJA KLIKNIĘCIA */
+
+.fuel-option:active{
+
+transform:scale(.95);
+
+}
+/* CONFIGURATOR */
+
+.fuel-config{
+
+padding:160px 10%;
+text-align:center;
+background:white;
+
+}
+
+.fuel-config h2{
+
+font-size:48px;
+margin-bottom:10px;
+
+}
+
+.fuel-desc{
+
+max-width:600px;
+margin:auto;
+color:#666;
+margin-bottom:80px;
+
+}
+
+/* LAYOUT */
+
+.fuel-layout{
+
+display:flex;
+justify-content:center;
+align-items:center;
+gap:120px;
+
+flex-wrap:wrap;
+
+}
+
+/* BUTELKA */
+
+.fuel-preview{
+
+position:relative;
+width:320px;
+height:420px;
+
+display:flex;
+align-items:center;
+justify-content:center;
+
+}
+
+.fuel-bottle{
+
+height:380px;
+z-index:2;
+
+transition:.5s cubic-bezier(.2,.8,.2,1);
+
+filter:drop-shadow(0 40px 70px rgba(0,0,0,.3));
+
+}
+
+.fuel-glow{
+
+position:absolute;
+
+width:380px;
+height:380px;
+
+border-radius:50%;
+
+filter:blur(120px);
+
+background:radial-gradient(circle,#7a2f14,transparent 70%);
+
+opacity:.8;
+
+transition:.5s;
+
+}
+
+/* OPCJE */
+
+.fuel-options{
+
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:30px;
+
+}
+
+/* KAFELKI */
+
+.fuel-card{
+
+background:#f5f5f7;
+padding:40px 50px;
+
+border-radius:26px;
+
+cursor:pointer;
+
+font-weight:600;
+
+font-size:18px;
+
+transition:.3s;
+
+}
+
+.fuel-card span{
+
+font-size:40px;
+display:block;
+margin-bottom:10px;
+
+}
+
+.fuel-card:hover{
+
+transform:translateY(-8px);
+box-shadow:0 20px 50px rgba(0,0,0,.15);
+
+}

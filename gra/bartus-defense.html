@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Bartus Defense</title>
+
+<link rel="stylesheet" href="bartus-defense.css">
+
+</head>
+<body>
+
+<section class="hero">
+
+<h1>BARTUS DEFENSE</h1>
+
+<p class="subtitle">
+Chroń swój budżet przed katastrofą
+</p>
+
+<div class="rules">
+
+<div>🛡️ Poruszaj tarczą aby blokować zagrożenia</div>
+<div>👶 = punkt</div>
+<div>💍 💸 = strata pieniędzy</div>
+<div>20 punktów = wygrana</div>
+
+</div>
+
+</section>
+
+
+<section class="hud">
+
+<div class="wallet-box">
+<div class="label">Budżet</div>
+<div id="wallets">💰💰💰💰💰</div>
+</div>
+
+<div class="score-box">
+<div class="label">Punkty</div>
+<div id="score">0</div>
+</div>
+
+</section>
+
+
+<section id="arena">
+
+<button id="startButton">
+START
+</button>
+
+</section>
+
+
+<section id="result">
+
+<img src="glowa.png">
+
+<h2 id="resultText"></h2>
+
+<button onclick="location.reload()">
+Zagraj ponownie
+</button>
+
+</section>
+
+
+<script src="bartus-defense.js"></script>
+
+</body>
+</html>

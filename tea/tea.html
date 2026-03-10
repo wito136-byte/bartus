@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Bartuś BARTEA</title>
+
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="tea.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div id="navbar"></div>
+
+
+<section class="tea-hero">
+
+<div class="tea-left">
+
+<h1 id="tea-title">Lemon Focus</h1>
+
+<p id="tea-desc" class="tea-desc">
+Orzeźwiająca herbata cytrynowa z naturalnym ekstraktem z liści herbaty.
+Delikatna słodycz i lekka cytrusowa kwasowość sprawiają,
+że napój idealnie sprawdza się w ciągu dnia.
+</p>
+
+<div class="tea-specs">
+500 ml • brewed tea • natural flavour
+</div>
+
+<div class="tea-price">
+5,99 zł
+</div>
+
+<div class="tea-switch">
+
+<button class="tea-btn active" data-tea="lemon">
+Lemon Focus
+</button>
+
+<button class="tea-btn" data-tea="peach">
+Peach Balance
+</button>
+
+<button class="tea-btn" data-tea="berry">
+Berry Flow
+</button>
+
+</div>
+
+</div>
+
+
+<div class="tea-right">
+
+<div class="tea-glow" id="teaGlow"></div>
+
+<img src="lemon.png"
+id="teaImage"
+class="tea-image">
+
+</div>
+
+</section>
+
+
+<section class="tea-info">
+
+<div class="tea-grid">
+
+<div>
+
+<h2>Skład</h2>
+
+<p id="tea-ingredients">
+napar z herbaty czarnej (woda, ekstrakt z liści herbaty),
+cukier, regulator kwasowości: kwas cytrynowy,
+aromat cytrynowy, przeciwutleniacz: kwas askorbinowy.
+</p>
+
+</div>
+
+<div>
+
+<h2>Wartości odżywcze (100 ml)</h2>
+
+<table class="nutrition-table">
+
+<tr><td>Energia</td><td>19 kcal</td></tr>
+<tr><td>Tłuszcz</td><td>0 g</td></tr>
+<tr><td>Węglowodany</td><td>4,5 g</td></tr>
+<tr><td>Białko</td><td>0 g</td></tr>
+<tr><td>Sól</td><td>0 g</td></tr>
+
+</table>
+
+</div>
+
+</div>
+
+</section>
+
+
+<section class="tea-section">
+
+<h2>Mrożona herbata w Bartusiowym stylu!</h2>
+
+<p class="tea-desc2">
+BARTEA to linia herbat mrożonych opartych na prawdziwym naparze
+z liści herbaty. Lekka słodycz, naturalne aromaty owocowe
+i orzeźwiający charakter sprawiają, że to napój idealny
+na każdą porę dnia.
+</p>
+
+<div class="tea-grid2">
+
+<div class="tea-box">
+<div class="tea-icon">🍃</div>
+<h3>Prawdziwa herbata</h3>
+<p>Napój przygotowany na bazie ekstraktu z liści herbaty.</p>
+</div>
+
+<div class="tea-box">
+<div class="tea-icon">🥤</div>
+<h3>Bez cukru</h3>
+<p>
+Nasze herbaty nie posiadają wartości energetycznej,
+dzięki czemu są idealnym wyborem dla osób dbających
+o zdrowie i kontrolę kalorii.
+</p>
+</div>
+
+<div class="tea-box">
+<div class="tea-icon">☕</div>
+<h3>40 mg kofeiny</h3>
+<p>
+Naturalna kofeina z liści herbaty zapewnia lekkie
+pobudzenie i poprawę koncentracji bez efektu „crash”.
+</p>
+</div>
+
+</div>
+
+
+<div class="tea-dessert">
+
+<div class="dessert-box">
+
+<img src="../musy.png" class="dessert-image">
+
+<div class="dessert-text">
+
+<h3>Na deser spróbuj Bartuśków</h3>
+
+<p>
+Naturalne musy owocowe bez dodatku cukru.
+Lekka przekąska idealna do napoju BARTEA.
+Prosty skład i naturalny smak owoców.
+</p>
+
+<a href="../musy/musy.html" class="protein-btn">
+Zobacz Bartuśki
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<script src="tea.js"></script>
+<script>
+fetch("/navbar.html")
+.then(res => res.text())
+.then(data => {
+document.getElementById("navbar").innerHTML = data;
+});
+</script>
+</body>
+</html>

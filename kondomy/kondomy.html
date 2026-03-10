@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Bartuś UltraSafe</title>
+
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="kondomy.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div id="age-gate">
+
+<div class="age-box">
+
+<h2>🔞 Strefa 18+</h2>
+
+<p>
+Strona zawiera treści przeznaczone dla osób pełnoletnich.
+Czy masz ukończone 18 lat?
+</p>
+
+<div class="age-buttons">
+
+<button id="age-yes">Tak, mam 18+</button>
+
+<button id="age-no">Nie</button>
+
+</div>
+
+</div>
+
+</div>
+
+
+
+<div id="navbar"></div>
+
+
+<section class="tea-hero">
+
+<div class="tea-left">
+
+<h1 id="kondom-title">UltraSafe Classic</h1>
+
+<p id="kondom-desc" class="tea-desc">
+Klasyczna prezerwatywa lateksowa zaprojektowana z myślą o bezpieczeństwie
+i komforcie. Odpowiednia grubość i elastyczny materiał zapewniają
+naturalne dopasowanie oraz wysoką skuteczność ochrony.
+</p>
+
+<div class="tea-specs">
+lateks naturalny • testowane • lubrykant silikonowy
+</div>
+
+<div class="tea-price">
+24,99 zł
+</div>
+
+<div class="tea-switch">
+
+<button class="tea-btn active" data-kondom="classic">
+Classic
+</button>
+
+<button class="tea-btn" data-kondom="boss">
+Boss
+</button>
+
+<button class="tea-btn" data-kondom="longplay">
+LongPlay
+</button>
+
+</div>
+
+</div>
+
+
+<div class="tea-right">
+
+<div class="tea-glow" id="kondomGlow"></div>
+
+<img src="classic.png"
+id="kondomImage"
+class="tea-image">
+
+</div>
+
+</section>
+
+
+<section class="tea-info">
+
+<div class="tea-grid">
+
+<div>
+
+<h2>Skład</h2>
+
+<p id="kondom-ingredients">
+lateks naturalny, lubrykant silikonowy, środek nawilżający
+zapewniający komfort użytkowania, substancje stabilizujące
+zapewniające trwałość materiału.
+</p>
+
+</div>
+
+<div>
+
+<h2>Specyfikacja</h2>
+
+<table class="nutrition-table">
+
+<tr><td>Materiał</td><td>Lateks naturalny</td></tr>
+<tr><td>Grubość</td><td>0.065 mm</td></tr>
+<tr><td>Średnica nominalna</td><td>52 mm</td></tr>
+<tr><td>Lubrykant</td><td>Silikonowy</td></tr>
+<tr><td>Testowane</td><td>Elektronicznie</td></tr>
+
+</table>
+
+</div>
+
+</div>
+
+</section>
+
+
+<section class="tea-section">
+
+<h2>Bezpieczeństwo w Bartusiowym stylu</h2>
+
+<p class="tea-desc2">
+Bartuś UltraSafe to linia prezerwatyw zaprojektowanych z myślą
+o bezpieczeństwie i komforcie. Każdy egzemplarz przechodzi
+elektroniczny test szczelności oraz kontrolę jakości,
+dzięki czemu możesz skupić się na tym co najważniejsze.
+</p>
+
+<div class="tea-grid2">
+
+<div class="tea-box">
+
+<div class="tea-icon">🛡️</div>
+
+<h3>Testowane bezpieczeństwo</h3>
+
+<p>
+Każda prezerwatywa przechodzi elektroniczny test szczelności
+zapewniający maksymalny poziom ochrony.
+</p>
+
+</div>
+
+<div class="tea-box">
+
+<div class="tea-icon">⚡</div>
+
+<h3>Naturalne dopasowanie</h3>
+
+<p>
+Elastyczny lateks dopasowuje się do ciała zapewniając
+komfort oraz naturalne odczucia.
+</p>
+
+</div>
+
+<div class="tea-box">
+
+<div class="tea-icon">🔬</div>
+
+<h3>Kontrola jakości</h3>
+
+<p>
+Produkcja zgodna z normami medycznymi gwarantuje
+wysoką trwałość i bezpieczeństwo produktu.
+</p>
+
+</div>
+
+</div>
+
+<section class="tea-calculator">
+
+<div class="calc-box">
+
+<div class="calc-text">
+
+<h2>Zagraj w grę Bartuś Defense</h2>
+
+<p>
+Już niedługo wersja beta gry Bartuś Defense!
+</p>
+<p>
+Gra pojawi się tutaj.
+</p>
+
+
+
+</div>
+
+<div class="calc-icon">
+👶💸
+</div>
+
+</div>
+
+</section>
+
+<div class="tea-dessert">
+
+<div class="dessert-box">
+
+<img src="../musy.png" class="dessert-image">
+
+<div class="dessert-text">
+
+<h3>Nie zdążyłeś kupić prezerwatyw Bartuś UltraSafe?</h3>
+
+<p>
+Nic straconego.
+Jeśli życie potoczyło się szybciej niż planowałeś,
+zadbaj przynajmniej o dobrą przekąskę dla najmłodszych.
+
+Bartuśki to naturalne musy owocowe bez dodatku cukru,
+które dzieci uwielbiają, a rodzice mogą podać bez wyrzutów sumienia.
+</p>
+
+<a href="../musy/musy.html" class="protein-btn">
+Poznaj Bartuśki
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<script src="kondomy.js"></script>
+
+<script>
+
+fetch("/navbar.html")
+.then(res => res.text())
+.then(data => {
+document.getElementById("navbar").innerHTML = data;
+});
+
+</script>
+
+</body>
+</html>
